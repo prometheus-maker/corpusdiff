@@ -3,3 +3,19 @@ __pycache__/
 corpora/
 *.jsonl
 build/
+
+# standard (projects restructure)
+node_modules/
+dist/
+.env
+.env.*
+.dev.vars
+.wrangler/
+.shopify/
+.react-router/
+*.pem
+*.key
+secrets/
+.forge/
+*.log
+*.pyc
